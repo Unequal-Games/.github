@@ -8,8 +8,8 @@ Gameplay Systems · LiveOps · Player Experience
 
 ![Total Visits](https://img.shields.io/badge/Total%20Visits-188M%2B-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)
 ![Favorites](https://img.shields.io/badge/Favorites-2.1M%2B-FFB800?style=for-the-badge)
-![Members](https://img.shields.io/badge/Members-5.2M%2B-9B59B6?style=for-the-badge)
 ![Live Games](https://img.shields.io/badge/Live%20Games-8-2ECC71?style=for-the-badge)
+![Members](https://img.shields.io/badge/Members-5.2M%2B-9B59B6?style=for-the-badge)
 
 </div>
 
